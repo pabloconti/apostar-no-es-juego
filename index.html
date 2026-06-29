@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apostar no es un juego | Prevención y ayuda</title>
+  <meta name="description" content="Página de prevención y ayuda sobre ludopatía y apuestas online. Proyecto transmedia Apostar no es un juego." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="#inicio" class="brand">
+      <span class="brand-dot"></span>
+      Apostar no es un juego
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#alertas">Señales</a>
+      <a href="#test">Test</a>
+      <a href="#mitos">Mitos</a>
+      <a href="#proyecto">Proyecto</a>
+      <a href="#ayuda">Ayuda</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Prevención · apuestas online · jóvenes</p>
+        <h1>Apostar no es un juego</h1>
+        <p class="hero-text">
+          Cuando una apuesta deja de ser entretenimiento y empieza a ocupar tu tiempo,
+          tu plata o tu cabeza, puede ser momento de pedir ayuda.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#test">Hacer test rápido</a>
+          <a class="btn btn-secondary" href="#ayuda">Buscar ayuda</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro">
+      <div class="section-title">
+        <p class="eyebrow">La problemática</p>
+        <h2>La apuesta se volvió parte de la rutina</h2>
+      </div>
+      <p class="lead">
+        Las apuestas online aparecen en redes sociales, transmisiones deportivas,
+        publicidades e influencers. Muchas veces se presentan como algo normal,
+        accesible y divertido, pero pueden generar ansiedad, aislamiento,
+        endeudamiento y pérdida de control.
+      </p>
+    </section>
+
+    <section class="section" id="alertas">
+      <div class="section-title">
+        <p class="eyebrow">Señales de alerta</p>
+        <h2>¿Cuándo empieza a ser un problema?</h2>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="icon">💸</div>
+          <h3>Perseguir pérdidas</h3>
+          <p>Apostar de nuevo para recuperar lo perdido suele aumentar el problema.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">📱</div>
+          <h3>No poder parar</h3>
+          <p>Entrar a la app aunque ya habías decidido no hacerlo.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">😰</div>
+          <h3>Ansiedad</h3>
+          <p>Pensar todo el día en cuotas, resultados o dinero apostado.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">👥</div>
+          <h3>Aislamiento</h3>
+          <p>Dejar de compartir momentos porque la atención está puesta en apostar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section test-section" id="test">
+      <div class="test-box">
+        <div>
+          <p class="eyebrow">Test rápido</p>
+          <h2>¿Te está pasando?</h2>
+          <p class="muted">
+            Marcá las situaciones con las que te identificás. No reemplaza una consulta profesional,
+            pero puede ayudarte a reconocer señales.
+          </p>
+        </div>
+
+        <form id="riskTest" class="risk-test">
+          <label><input type="checkbox" /> Pensás seguido en apostar.</label>
+          <label><input type="checkbox" /> Apostás más dinero del que querías.</label>
+          <label><input type="checkbox" /> Intentaste parar y no pudiste.</label>
+          <label><input type="checkbox" /> Mentís u ocultás cuánto apostás.</label>
+          <label><input type="checkbox" /> Apostás para recuperar pérdidas.</label>
+          <label><input type="checkbox" /> Te genera ansiedad no poder jugar.</label>
+          <label><input type="checkbox" /> Dejaste de disfrutar partidos por mirar cuotas.</label>
+
+          <button type="submit" class="btn btn-primary">Ver resultado</button>
+        </form>
+
+        <div class="result" id="resultBox" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section calculator-section">
+      <div class="section-title">
+        <p class="eyebrow">Calculadora</p>
+        <h2>¿Cuánto ocupa la apuesta en tu mes?</h2>
+      </div>
+
+      <div class="calc">
+        <div class="calc-form">
+          <label for="weeklyAmount">¿Cuánto gastás por semana en apuestas?</label>
+          <div class="input-row">
+            <span>$</span>
+            <input id="weeklyAmount" type="number" min="0" placeholder="Ej: 3000" />
+          </div>
+          <button id="calcBtn" class="btn btn-secondary">Calcular</button>
+        </div>
+
+        <div class="calc-result" id="calcResult">
+          Ingresá un monto para ver cuánto representa en un mes y en un año.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="mitos">
+      <div class="section-title">
+        <p class="eyebrow">Mitos y verdades</p>
+        <h2>Lo que parece control, muchas veces no lo es</h2>
+      </div>
+
+      <div class="myths">
+        <div class="myth">
+          <h3>“Sé mucho de fútbol, entonces voy a ganar”</h3>
+          <p>Conocer un deporte no elimina el azar ni la ventaja de las casas de apuestas.</p>
+        </div>
+        <div class="myth">
+          <h3>“Una más y recupero todo”</h3>
+          <p>Perseguir pérdidas es una de las conductas más comunes en el juego problemático.</p>
+        </div>
+        <div class="myth">
+          <h3>“Solo juego por diversión”</h3>
+          <p>La señal de alerta aparece cuando ya no se puede elegir cuándo parar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section project" id="proyecto">
+      <div class="section-title">
+        <p class="eyebrow">Universo transmedia</p>
+        <h2>Explorá el proyecto</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span>01</span>
+          <h3>Capítulo 1</h3>
+          <p>
+            Mateo deja de disfrutar el fútbol y queda atrapado entre cuotas,
+            ansiedad y falsas promesas de control.
+          </p>
+          <video class="video-player" controls preload="metadata" playsinline poster="poster-capitulo1.svg">
+            <source src="capitulo1.mp4" type="video/mp4" />
+            Tu navegador no soporta la reproducción de video.
+          </video>
+        </article>
+
+        <article class="timeline-item">
+          <span>02</span>
+          <h3>Capítulo 2</h3>
+          <p>
+            La tensión crece cuando el juego se vuelve una necesidad y la rutina empieza a cambiar.
+          </p>
+          <video class="video-player" controls preload="metadata" playsinline poster="poster-capitulo2.svg">
+            <source src="capitulo2.mp4" type="video/mp4" />
+            Tu navegador no soporta la reproducción de video.
+          </video>
+        </article>
+
+        <article class="timeline-item">
+          <span>03</span>
+          <h3>Podcast: Después del clic</h3>
+          <p>
+            Testimonios, especialistas y familias ayudan a entender qué hay detrás
+            de la ludopatía y las apuestas online.
+          </p>
+          <video class="video-player" controls preload="metadata" playsinline>
+            <source src="podcast.mp4" type="video/mp4" />
+            Tu navegador no soporta la reproducción de video.
+          </video>
+        </article>
+
+        <article class="timeline-item">
+          <span>04</span>
+          <h3>Juego: Apostador de mierda</h3>
+          <p>
+            Una dinámica grupal con humor para señalar conductas cotidianas y abrir debate.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <span>05</span>
+          <h3>Esta página web</h3>
+          <p>
+            Un espacio de prevención, autoevaluación y ayuda para transformar la reflexión en acción.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section help" id="ayuda">
+      <div class="help-card">
+        <p class="eyebrow">Ayuda y prevención</p>
+        <h2>No tenés que manejarlo solo</h2>
+        <p>
+          Si sentís que las apuestas están ocupando demasiado espacio en tu vida,
+          hablar con alguien puede ser el primer paso. También podés buscar acompañamiento profesional
+          y reducir el acceso a las aplicaciones de apuestas.
+        </p>
+
+        <div class="help-grid">
+          <div>
+            <h3>Acciones concretas</h3>
+            <ul>
+              <li>Desinstalar apps de apuestas.</li>
+              <li>Desactivar notificaciones y publicidades.</li>
+              <li>Hablar con un amigo, familiar o adulto de confianza.</li>
+              <li>Evitar apostar para recuperar pérdidas.</li>
+              <li>Buscar ayuda profesional.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Si estás en crisis</h3>
+            <p>
+              Si la situación te sobrepasa o sentís que podés hacerte daño,
+              pedí ayuda inmediata a alguien cercano o comunicate con un servicio de emergencia local.
+            </p>
+            <a class="btn btn-primary" href="https://www.asistenciaalsuicida.org.ar/ayuda" target="_blank" rel="noopener">
+              Centro de Asistencia al Suicida
+            </a>
+            <p class="small">Argentina: 0800 345 1435</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+
+  <footer class="footer">
+    <h2>Apostar no es un juego</h2>
+    <p>Proyecto académico transmedia · Grupo 9 - Los Bo</p>
+    <p class="small">Esta página es informativa y de prevención. No reemplaza atención profesional.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
